@@ -1,9 +1,9 @@
-package com.safe.wallet.service.impl;
+package com.safe.wallet.api.service.impl;
 
 import com.safe.wallet.models.ApiModels.AccountResponse;
 import com.safe.wallet.models.ApiModels.BalanceResponse;
 import com.safe.wallet.error.WalletException;
-import com.safe.wallet.service.AccountService;
+import com.safe.wallet.api.service.AccountService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
 import org.springframework.jdbc.core.JdbcTemplate;

@@ -1,4 +1,4 @@
-package com.safe.wallet.service;
+package com.safe.wallet.api.service;
 
 import com.safe.wallet.models.ApiModels.AccountResponse;
 import com.safe.wallet.models.ApiModels.BalanceResponse;

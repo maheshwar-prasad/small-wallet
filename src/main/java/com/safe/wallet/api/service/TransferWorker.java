@@ -1,4 +1,4 @@
-package com.safe.wallet.service;
+package com.safe.wallet.api.service;
 
 import com.safe.wallet.error.WalletException;
 import com.safe.wallet.models.ApiModels.TransferRequest;

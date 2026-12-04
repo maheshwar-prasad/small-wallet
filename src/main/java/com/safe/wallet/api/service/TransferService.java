@@ -1,5 +1,5 @@
 
-package com.safe.wallet.service;
+package com.safe.wallet.api.service;
 
 import com.safe.wallet.models.ApiModels.TransferRequest;
 import com.safe.wallet.models.ApiModels.TransferResponse;

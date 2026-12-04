@@ -1,10 +1,10 @@
-package com.safe.wallet.service.impl;
+package com.safe.wallet.api.service.impl;
 
 import com.safe.wallet.models.ApiModels.TransferRequest;
 import com.safe.wallet.models.ApiModels.TransferResponse;
 import com.safe.wallet.error.WalletException;
-import com.safe.wallet.service.TransferService;
-import com.safe.wallet.service.TransferWorker;
+import com.safe.wallet.api.service.TransferService;
+import com.safe.wallet.api.service.TransferWorker;
 import lombok.RequiredArgsConstructor;
 import org.springframework.dao.DuplicateKeyException;
 import org.springframework.http.HttpStatus;

@@ -1,10 +1,9 @@
-package com.safe.wallet.api;
+package com.safe.wallet.api.service;
 
 import com.safe.wallet.models.ApiModels.AccountResponse;
 import com.safe.wallet.models.ApiModels.BalanceResponse;
 import com.safe.wallet.models.ApiModels.CreateAccountRequest;
 import com.safe.wallet.models.ApiModels.MoneyRequest;
-import com.safe.wallet.service.AccountService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;

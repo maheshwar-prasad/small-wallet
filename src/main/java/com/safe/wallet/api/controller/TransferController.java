@@ -1,8 +1,8 @@
-package com.safe.wallet.api;
+package com.safe.wallet.api.controller;
 
 import com.safe.wallet.models.ApiModels.TransferRequest;
 import com.safe.wallet.models.ApiModels.TransferResponse;
-import com.safe.wallet.service.TransferService;
+import com.safe.wallet.api.service.TransferService;
 import jakarta.validation.Valid;
 import lombok.RequiredArgsConstructor;
 import org.springframework.http.HttpStatus;
